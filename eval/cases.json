@@ -1,0 +1,162 @@
+[
+  {
+    "name": "normal_00",
+    "data": "data/eval/normal_00.csv"
+  },
+  {
+    "name": "normal_01",
+    "data": "data/eval/normal_01.csv"
+  },
+  {
+    "name": "normal_02",
+    "data": "data/eval/normal_02.csv"
+  },
+  {
+    "name": "normal_03",
+    "data": "data/eval/normal_03.csv"
+  },
+  {
+    "name": "normal_04",
+    "data": "data/eval/normal_04.csv"
+  },
+  {
+    "name": "normal_05",
+    "data": "data/eval/normal_05.csv"
+  },
+  {
+    "name": "normal_06",
+    "data": "data/eval/normal_06.csv"
+  },
+  {
+    "name": "normal_07",
+    "data": "data/eval/normal_07.csv"
+  },
+  {
+    "name": "normal_08",
+    "data": "data/eval/normal_08.csv"
+  },
+  {
+    "name": "normal_09",
+    "data": "data/eval/normal_09.csv"
+  },
+  {
+    "name": "normal_10",
+    "data": "data/eval/normal_10.csv"
+  },
+  {
+    "name": "normal_11",
+    "data": "data/eval/normal_11.csv"
+  },
+  {
+    "name": "normal_12",
+    "data": "data/eval/normal_12.csv"
+  },
+  {
+    "name": "normal_13",
+    "data": "data/eval/normal_13.csv"
+  },
+  {
+    "name": "normal_14",
+    "data": "data/eval/normal_14.csv"
+  },
+  {
+    "name": "normal_15",
+    "data": "data/eval/normal_15.csv"
+  },
+  {
+    "name": "normal_16",
+    "data": "data/eval/normal_16.csv"
+  },
+  {
+    "name": "normal_17",
+    "data": "data/eval/normal_17.csv"
+  },
+  {
+    "name": "normal_18",
+    "data": "data/eval/normal_18.csv"
+  },
+  {
+    "name": "normal_19",
+    "data": "data/eval/normal_19.csv"
+  },
+  {
+    "name": "edge_all_fail",
+    "data": "data/eval/edge_all_fail.csv"
+  },
+  {
+    "name": "edge_all_pass",
+    "data": "data/eval/edge_all_pass.csv"
+  },
+  {
+    "name": "edge_all_excellent",
+    "data": "data/eval/edge_all_excellent.csv"
+  },
+  {
+    "name": "edge_single_class",
+    "data": "data/eval/edge_single_class.csv"
+  },
+  {
+    "name": "edge_single_subject",
+    "data": "data/eval/edge_single_subject.csv"
+  },
+  {
+    "name": "edge_tiny_3",
+    "data": "data/eval/edge_tiny_3.csv"
+  },
+  {
+    "name": "edge_big_90",
+    "data": "data/eval/edge_big_90.csv"
+  },
+  {
+    "name": "edge_outlier",
+    "data": "data/eval/edge_outlier.csv"
+  },
+  {
+    "name": "edge_fullmark_150",
+    "data": "data/eval/edge_fullmark_150.csv"
+  },
+  {
+    "name": "edge_exact_passline",
+    "data": "data/eval/edge_exact_passline.csv"
+  },
+  {
+    "name": "edge_zero_gap",
+    "data": "data/eval/edge_zero_gap.csv"
+  },
+  {
+    "name": "edge_many_decimal",
+    "data": "data/eval/edge_many_decimal.csv"
+  },
+  {
+    "name": "edge_pass_eq_exc",
+    "data": "data/eval/edge_pass_eq_exc.csv"
+  },
+  {
+    "name": "edge_absent_zero",
+    "data": "data/eval/edge_absent_zero.csv"
+  },
+  {
+    "name": "edge_mixed_full",
+    "data": "data/eval/edge_mixed_full.csv"
+  },
+  {
+    "name": "edge_very_high",
+    "data": "data/eval/edge_very_high.csv"
+  },
+  {
+    "name": "edge_very_low",
+    "data": "data/eval/edge_very_low.csv"
+  },
+  {
+    "name": "edge_two_subj_only",
+    "data": "data/eval/edge_two_subj_only.csv"
+  },
+  {
+    "name": "edge_gap_opposite",
+    "data": "data/eval/edge_gap_opposite.csv"
+  },
+  {
+    "name": "edge_rounding_trap",
+    "data": "data/eval/edge_rounding_trap.csv"
+  }
+]
